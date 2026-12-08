@@ -48,7 +48,7 @@ export default function Home() {
       </section>
 
       <footer className="mx-auto w-full max-w-5xl px-4 py-6 text-center text-xs text-muted sm:px-6">
-        Built with Next.js 16 and the public GitHub API. Day 3 of Everyday App.
+        built by <a href="https://eldaly.me" target="_blank" rel="noopener" className="text-fg underline decoration-border underline-offset-4 transition hover:text-accent hover:decoration-accent">eldaly.me</a>
       </footer>
     </main>
   );

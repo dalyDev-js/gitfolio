@@ -228,6 +228,9 @@ async function Portfolio({ params }: { params: PageProps<"/[username]">["params"
           <Link href="/" className="inline-flex h-10 items-center rounded-xl bg-fg px-4 font-medium text-bg transition hover:opacity-90">
             Make your GitFolio
           </Link>
+          <p className="mt-6 text-xs">
+            built by <a href="https://eldaly.me" target="_blank" rel="noopener" className="text-fg underline decoration-border underline-offset-4 transition hover:text-accent hover:decoration-accent">eldaly.me</a>
+          </p>
         </footer>
       </div>
     </div>
